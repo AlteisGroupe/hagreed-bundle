@@ -61,7 +61,7 @@ politique de confidentialité et de gestion des données personnelles de Brevo s
                             ->scalarNode('name')->example('Google Analytics')->defaultNull()->end()
                             ->scalarNode('description')->defaultNull()->end()
                             ->scalarNode('link')->example('https://marketingplatform.google.com/about/analytics/terms/fr/')->defaultNull()->end()
-                            ->enumNode('category')->values(['NECESSARY', 'STATISTQUES', 'MARKETING', 'PREFERENCES', 'DIVERS'])->end()
+                            ->enumNode('category')->values(['NECESSARY', 'STATISTIQUES', 'MARKETING', 'PREFERENCES', 'DIVERS'])->end()
                         ->end()
                     ->end()
                 ->end()

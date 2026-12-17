@@ -59,7 +59,7 @@ class AlteisHagreedBundleTest extends TestCase
                     'name' => 'Google Analytics',
                     'description' => 'Analytics cookie',
                     'link' => 'https://example.com/ga',
-                    'category' => 'STATISTQUES',
+                    'category' => 'STATISTIQUES',
                 ],
             ],
             'consents_form_list' => [
