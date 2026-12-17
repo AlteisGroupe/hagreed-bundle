@@ -5,7 +5,7 @@ Link site: https://www.hagreed.com/
 
 ## Configuration
 ### installation
-Hagreed Bundle requires PHP 8.2 or higher and Symfony 7.0 or higher. Run the following command to install it in your application:
+Hagreed Bundle requires Symfony 7.0+ (with PHP 8.2 or higher) or Symfony 8.0+ / 8.2 (with PHP 8.4 or higher). Run the following command to install it in your application:
 ```shell
 composer require alteis/hagreed-bundle
 ```
