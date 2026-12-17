@@ -1,8 +1,8 @@
 {
   "name": "@alteis/hagreed-bundle",
   "description": "plugin hagreed in Bundle Symfony",
-  "version": "1.0.0",
-  "license": "Apache-2.0",
+  "version": "8.0.0",
+  "license": "MIT",
   "symfony": {
     "importmap": {
       "@tizy/hagreed/hagreed.js": "^1.2.7",

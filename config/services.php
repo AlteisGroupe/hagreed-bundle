@@ -28,6 +28,6 @@ return static function (ContainerConfigurator $container): void {
         ->tag('console.command');
 
 
-    $container->services()->set(ApiHagreedService::class)->arg('$token', '%alteis_hagreed.token%')->private()->autowire();
+    $container->services()->set(ApiHagreedService::class)->arg('$token', '%alteis_hagreed.token%')->autowire();
     $container->services()->alias(ApiHagreedInterface::class, ApiHagreedService::class);
 };
